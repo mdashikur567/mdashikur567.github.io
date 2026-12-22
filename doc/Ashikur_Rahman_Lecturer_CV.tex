@@ -1,0 +1,129 @@
+% ModernCV Contemporary, based on the ModernCV template by Xavier Danaux
+% and the ModernCV maintainers: https://www.overleaf.com/latex/templates/moderncv-and-cover-letter-template/sttkgjcysttn
+% Overleaf compiler: pdfLaTeX. Requires ModernCV 2.4.1 or later.
+\documentclass[11pt,a4paper,sans]{moderncv}
+
+\moderncvcolor{cerulean}
+\definecolor{headTL}{HTML}{12283F}
+\definecolor{headBR}{HTML}{203D55}
+\definecolor{headhr}{HTML}{667F91}
+\definecolor{color0}{HTML}{192734}
+\definecolor{color1}{HTML}{215772}
+\definecolor{color2}{HTML}{425C6D}
+\moderncvstyle[noqr]{contemporary}
+
+% ModernCV 2.4.1 also reads the frame width for photo-free headers.
+\makeatletter
+\providecommand*{\@photoframewidth}{0.5pt}
+\makeatother
+
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{microtype}
+\usepackage[a4paper,hmargin=18mm,top=15mm,bottom=17mm,footskip=10mm]{geometry}
+
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\setlength{\hintscolumnwidth}{39mm}
+\setlength{\separatorcolumnwidth}{3mm}
+\renewcommand*{\sectionfont}{\Large\bfseries\upshape}
+\renewcommand*{\hintfont}{\small}
+\renewcommand*{\titlefont}{\large\mdseries\upshape}
+\renewcommand*{\addressfont}{\small\upshape}
+\newcommand{\cvlink}[2]{\href{#1}{\textcolor{color1}{#2}}}
+\newcommand{\thesislink}[2]{\textbf{Thesis}\enspace\cvlink{#1}{\textit{#2}}}
+
+\name{Md. Ashikur}{Rahman}
+\address{Dhaka, Bangladesh}{}{}
+\phone[mobile]{+880 1712-327242}
+\email{mdashikur567@gmail.com}
+\extrainfo{\href{https://mdashikur567.github.io/}{Portfolio}\enspace\textbar\enspace
+  \href{https://github.com/mdashikur567}{GitHub}\enspace\textbar\enspace
+  \href{https://www.linkedin.com/in/mdashikur567}{LinkedIn}}
+\title{Curriculum Vitae}
+
+\begin{document}
+\makecvtitle
+
+\section{Profile}
+\cvitem{}{Technical instructor and software engineer with an M.Sc., industry experience in applied AI, and a first-author journal publication in machine learning. Teaching experience includes hands-on web and database instruction, assessment design, and project mentoring.}
+
+\section{Teaching Experience}
+\cventry{Jun 2024--Mar 2025}
+  {Industry Trainer, Web Design and Development}
+  {}{}{}
+  {EDGE Digital Skills Training, Institute of Information Technology, NSTU
+   \begin{itemize}
+     \item Taught front-end development with HTML, CSS, Bootstrap, and JavaScript, and back-end development with PHP and Laravel.
+     \item Led MySQL sessions on relational design, normalization, joins, indexing, and query optimization.
+     \item Designed course materials, assignments, quizzes, and assessment criteria.
+     \item Mentored and assessed cohorts of 25+ trainees on full-stack projects.
+   \end{itemize}}
+\cvitem{Teaching interests}{Structured and object-oriented programming, data structures and algorithms, database systems, software engineering, web engineering, and introductory machine learning.}
+
+\section{Education}
+\cventry{Aug 2022--Mar 2024}{M.Sc. Engineering in Computer Science and Telecommunication Engineering}{}{}{}
+  {Noakhali Science and Technology University, Bangladesh \enspace \textbf{CGPA} 3.85/4.00\newline
+   \thesislink{https://mdashikur567.github.io/doc/ashik-thesis-msc.pdf}{Effect of Russia-Ukraine War on World Energy Companies in Stock Markets Using Principal Component Analysis}}
+
+\cventry{Jan 2017--Mar 2022}{B.Sc. Engineering in Computer Science and Telecommunication Engineering}{}{}{}
+  {Noakhali Science and Technology University, Bangladesh \enspace \textbf{CGPA} 3.57/4.00\newline
+   \thesislink{https://mdashikur567.github.io/doc/ashik-thesis-bsc.pdf}{An Exploratory Analysis of Feature Selection for Malware Detection with Simple Machine Learning Algorithms}}
+
+\cventry{2014--2016}{Higher Secondary Certificate (HSC), Science}{}{}{}
+  {Government Science College, Dhaka \enspace \textbf{GPA} 5.00/5.00}
+\cventry{2012--2014}{Secondary School Certificate (SSC), Science}{}{}{}
+  {Ashirpar High School, Cumilla \enspace \textbf{GPA} 5.00/5.00}
+
+\section{Research and Publications}
+\cvitem{Research interests}{Applied machine learning, cybersecurity, feature selection, and data analytics.}
+\cvitem{2023}{\textbf{Md Ashikur Rahman}, Syful Islam, Yusuf Sulistyo Nugroho, Fatah Yasin Al Irsyadi, and Md Javed Hossain. An Exploratory Analysis of Feature Selection for Malware Detection with Simple Machine Learning Algorithms. \textit{Journal of Communications Software and Systems}, 19(3), 207--219.
+  \cvlink{https://doi.org/10.24138/jcomss-2023-0091}{doi:10.24138/jcomss-2023-0091}.}
+
+\section{Honors and Fellowships}
+\cventry{2023}{National Science and Technology (NST) Fellowship}{}{}{}
+  {Awarded by Bangladesh's Ministry of Science and Technology for postgraduate thesis research.}
+
+\newpage
+{\small\color{color2}\textbf{Md. Ashikur Rahman}\hfill Curriculum Vitae\par}
+
+\section{Industry Experience}
+\cventry{Jun 2024--Present}{Software Engineer}{Gigalogy}{}{}
+  {\begin{itemize}
+     \item Developed AI-powered file generation with a Python backend built using FastAPI and a React chat interface for creating and downloading files.
+     \item Integrated large language model (LLM) tools across multiple model providers.
+     \item Built and maintained web applications with PHP, Laravel, Vue.js, and Vuetify.
+   \end{itemize}}
+
+\cventry{Aug 2023--May 2024}{Software Engineer}{Softanis}{}{}
+  {Built and maintained Laravel applications, supported WordPress development, and worked with data workflows in Zoho CRM.}
+
+\section{Selected Projects}
+\cventry{Nov 2021--Nov 2023}{\cvlink{https://admission.nstu.edu.bd/}{NSTU Admission System}}{Full-Stack Developer}{}{}
+  {Developed registration, payments, results, applicant migration, and notification workflows in three phases covering the 2020--21, 2021--22, and 2022--23 admission cycles. Stack: Laravel, MySQL, jQuery, and Bootstrap.}
+
+\cventry{Oct 2022--Nov 2022}{\cvlink{https://gender-response.police.gov.bd}{Bangladesh Police Online Training Module}}{Full-Stack Developer}{}{}
+  {Built a PHP and MySQL training platform with course modules, surveys, quizzes, and completion certificates. Integrated it with Bangladesh Police PIMS.}
+
+\section{University Activities}
+\cvitem{Web Developer}{NSTU Software Development Team}
+\cvitem{Joint Secretary}{Computer Science and Telecommunication Engineering Club, NSTU}
+
+\section{Technical Skills}
+\cvitem{Programming}{C, C++, Python, PHP, JavaScript}
+\cvitem{Frontend}{React, Vue.js, Vuetify, HTML, CSS, Bootstrap}
+\cvitem{Backend}{FastAPI, Laravel}
+\cvitem{Databases}{MySQL, Oracle PL/SQL}
+\cvitem{Research and tools}{MATLAB, Git}
+
+\section{References}
+\cvitem{}{Department of Computer Science and Telecommunication Engineering, Noakhali Science and Technology University}
+\cvitem{M.Sc. supervisor}{\textbf{Dr. Ashadun Nobi}, Professor\newline
+  \cvlink{mailto:ashad@nstu.edu.bd}{ashad@nstu.edu.bd}\enspace
+  \cvlink{tel:+8801717207155}{+880 1717-207155}}
+\cvitem{B.Sc. supervisor}{\textbf{Md. Javed Hossain}, Professor\newline
+  \cvlink{mailto:javed@nstu.edu.bd}{javed@nstu.edu.bd}\enspace
+  \cvlink{tel:+8801718175139}{+880 1718-175139}}
+
+\end{document}

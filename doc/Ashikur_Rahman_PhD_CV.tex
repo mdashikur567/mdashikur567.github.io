@@ -1,0 +1,135 @@
+% ModernCV Contemporary, based on the ModernCV template by Xavier Danaux
+% and the ModernCV maintainers: https://www.overleaf.com/latex/templates/moderncv-and-cover-letter-template/sttkgjcysttn
+% Overleaf compiler: pdfLaTeX. Requires ModernCV 2.4.1 or later.
+\documentclass[11pt,a4paper,sans]{moderncv}
+
+\moderncvcolor{cerulean}
+\definecolor{headTL}{HTML}{12283F}
+\definecolor{headBR}{HTML}{203D55}
+\definecolor{headhr}{HTML}{667F91}
+\definecolor{color0}{HTML}{192734}
+\definecolor{color1}{HTML}{215772}
+\definecolor{color2}{HTML}{425C6D}
+\moderncvstyle[noqr]{contemporary}
+
+% ModernCV 2.4.1 also reads the frame width for photo-free headers.
+\makeatletter
+\providecommand*{\@photoframewidth}{0.5pt}
+\makeatother
+
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{microtype}
+\usepackage[a4paper,hmargin=18mm,top=15mm,bottom=17mm,footskip=10mm]{geometry}
+
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\setlength{\hintscolumnwidth}{39mm}
+\setlength{\separatorcolumnwidth}{3mm}
+\renewcommand*{\sectionfont}{\Large\bfseries\upshape}
+\renewcommand*{\hintfont}{\small}
+\renewcommand*{\titlefont}{\large\mdseries\upshape}
+\renewcommand*{\addressfont}{\small\upshape}
+\newcommand{\cvlink}[2]{\href{#1}{\textcolor{color1}{#2}}}
+\newcommand{\thesislink}[2]{\textbf{Thesis}\enspace\cvlink{#1}{\textit{#2}}}
+
+\name{Md. Ashikur}{Rahman}
+\address{Dhaka, Bangladesh}{}{}
+\phone[mobile]{+880 1712-327242}
+\email{mdashikur567@gmail.com}
+\extrainfo{\href{https://mdashikur567.github.io/}{Portfolio}\enspace\textbar\enspace
+  \href{https://github.com/mdashikur567}{GitHub}\enspace\textbar\enspace
+  \href{https://www.linkedin.com/in/mdashikur567}{LinkedIn}}
+\title{Curriculum Vitae}
+
+\begin{document}
+\makecvtitle
+
+\section{Research Interests}
+\cvitem{}{Applied machine learning for cybersecurity, with an emphasis on malware detection, feature selection, and classifier evaluation. Broader interests include dimensionality reduction and statistical analysis of multivariate data.}
+
+\section{Education}
+\cventry{Aug 2022--Mar 2024}{M.Sc. Engineering in Computer Science and Telecommunication Engineering}{}{}{}
+  {Noakhali Science and Technology University, Bangladesh\newline
+   \textbf{CGPA} 3.85/4.00\quad\textbf{Supervisor}\enspace Dr. Ashadun Nobi\newline
+   \thesislink{https://mdashikur567.github.io/doc/ashik-thesis-msc.pdf}{Effect of Russia-Ukraine War on World Energy Companies in Stock Markets Using Principal Component Analysis}}
+
+\cventry{Jan 2017--Mar 2022}{B.Sc. Engineering in Computer Science and Telecommunication Engineering}{}{}{}
+  {Noakhali Science and Technology University, Bangladesh\newline
+   \textbf{CGPA} 3.57/4.00\quad\textbf{Supervisor}\enspace Md. Javed Hossain\newline
+   \thesislink{https://mdashikur567.github.io/doc/ashik-thesis-bsc.pdf}{An Exploratory Analysis of Feature Selection for Malware Detection with Simple Machine Learning Algorithms}}
+
+\cventry{2014--2016}{Higher Secondary Certificate (HSC), Science}{}{}{}
+  {Government Science College, Dhaka \enspace \textbf{GPA} 5.00/5.00}
+\cventry{2012--2014}{Secondary School Certificate (SSC), Science}{}{}{}
+  {Ashirpar High School, Cumilla \enspace \textbf{GPA} 5.00/5.00}
+
+\section{Publications}
+\cvitem{2023}{\textbf{Md Ashikur Rahman}, Syful Islam, Yusuf Sulistyo Nugroho, Fatah Yasin Al Irsyadi, and Md Javed Hossain. An Exploratory Analysis of Feature Selection for Malware Detection with Simple Machine Learning Algorithms. \textit{Journal of Communications Software and Systems}, 19(3), 207--219.
+  \cvlink{https://doi.org/10.24138/jcomss-2023-0091}{doi:10.24138/jcomss-2023-0091}.}
+
+\section{Research Experience}
+\cventry{M.Sc. thesis, 2024}{Energy Market Analysis Using Principal Component Analysis}{}{}{}
+  {\begin{itemize}
+     \item Analyzed daily stock data for 50 energy companies from July 2018 to June 2023 to compare market behavior during the COVID-19 pandemic and the Russia--Ukraine war.
+     \item Used principal component analysis, heat maps, and Ward's hierarchical clustering to compare company-level patterns. Observed a larger shift during the pandemic in the sample studied.
+   \end{itemize}}
+
+\cventry{B.Sc. thesis, 2022}{Feature Selection for Machine Learning-Based Malware Detection}{}{}{}
+  {\begin{itemize}
+     \item Applied information-gain feature selection and evaluated six classifiers across two malware datasets using accuracy, precision, recall, and F1 score.
+     \item Decision trees and random forests performed best in the reported comparisons. The study led to the first-author journal article listed above.
+   \end{itemize}}
+
+\section{Honors and Fellowships}
+\cventry{2023}{National Science and Technology (NST) Fellowship}{}{}{}
+  {Awarded by Bangladesh's Ministry of Science and Technology for postgraduate thesis research.}
+
+\newpage
+{\small\color{color2}\textbf{Md. Ashikur Rahman}\hfill Curriculum Vitae\par}
+
+\section{Technical Skills}
+\cvitem{Methods}{Data preprocessing, feature selection, supervised classification, model evaluation, principal component analysis, hierarchical clustering, and statistical visualization}
+\cvitem{Scientific computing}{Python, MATLAB, and Spyder}
+\cvitem{Web development}{React, FastAPI}
+\cvitem{Code and data}{C, C++, PHP, JavaScript, MySQL, Oracle PL/SQL, and Git}
+
+\section{Teaching Experience}
+\cventry{Jun 2024--Mar 2025}{Industry Trainer, Web Design and Development}{}{}{}
+  {EDGE Digital Skills Training, Institute of Information Technology, NSTU
+   \begin{itemize}
+     \item Delivered practical instruction in front-end development, PHP and Laravel, and MySQL database design and querying.
+     \item Designed assignments and quizzes and mentored cohorts of 25+ trainees on full-stack projects.
+   \end{itemize}}
+
+\section{Industry Experience}
+\cventry{Jun 2024--Present}{Software Engineer}{Gigalogy}{}{}
+  {\begin{itemize}
+     \item Implemented file generation for an applied AI project, using a Python/FastAPI backend and a React chat interface for downloading model-generated files.
+     \item Extended tool calling across multiple large language model (LLM) providers, including integrations using the Model Context Protocol (MCP).
+     \item Built and maintained web applications with PHP, Laravel, Vue.js, and Vuetify.
+   \end{itemize}}
+
+\cventry{Aug 2023--May 2024}{Software Engineer}{Softanis}{}{}
+  {Developed Laravel applications and worked with data workflows in Zoho CRM.}
+
+\section{Selected Projects}
+\cventry{Nov 2021--Nov 2023}{\cvlink{https://admission.nstu.edu.bd/}{NSTU Admission System}}{Full-Stack Developer}{}{}
+  {Developed database-backed registration, payments, and results workflows in three phases covering three university admission cycles.}
+
+\cventry{Oct 2022--Nov 2022}{\cvlink{https://gender-response.police.gov.bd}{Bangladesh Police Online Training Module}}{Full-Stack Developer}{}{}
+  {Built online training workflows for course delivery, surveys, quizzes, and completion certificates.}
+
+\section{University Activities}
+\cvitem{Web Developer}{NSTU Software Development Team}
+\cvitem{Joint Secretary}{Computer Science and Telecommunication Engineering Club, NSTU}
+
+\section{References}
+\cvitem{}{Department of Computer Science and Telecommunication Engineering, Noakhali Science and Technology University}
+\cvitem{M.Sc. supervisor}{\textbf{Dr. Ashadun Nobi}, Professor \enspace
+  \cvlink{mailto:ashad@nstu.edu.bd}{ashad@nstu.edu.bd}}
+\cvitem{B.Sc. supervisor}{\textbf{Md. Javed Hossain}, Professor \enspace
+  \cvlink{mailto:javed@nstu.edu.bd}{javed@nstu.edu.bd}}
+
+\end{document}
